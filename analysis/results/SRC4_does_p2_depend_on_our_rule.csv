@@ -1,0 +1,4 @@
+rule,sign_in_only,sign_in_only_reach_payment_pct,created_account,created_account_reach_payment_pct
+1 Remove nothing,3453,32.6,1947,54.7
+2 Our rule: repeated page routes,1454,77.4,1947,54.7
+"3 Remove every session that saw the cap, paid or not",1371,81.3,1909,54.8

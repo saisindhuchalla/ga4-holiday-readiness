@@ -1,0 +1,14 @@
+# Python packages for the whole project (Python 3.9)
+dbt-bigquery==1.10.2
+google-cloud-bigquery==3.41.0
+pandas==2.3.3
+numpy==2.0.2
+db-dtypes==1.6.0
+PyYAML==6.0.3
+# Stage 4 notebooks
+scipy==1.13.1
+statsmodels==0.14.6
+matplotlib==3.9.4
+nbconvert==7.17.2
+nbclient==0.10.2
+ipykernel==6.31.0

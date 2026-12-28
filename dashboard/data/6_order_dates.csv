@@ -1,0 +1,7 @@
+order_placed,stock_arrives,peak_units_still_to_sell,share_of_peak_left,advice
+2020-10-26,2020-11-23,10678,1.0,Best: full peak covered
+2020-11-02,2020-11-30,8279,0.775,Good
+2020-11-09,2020-12-07,5895,0.552,Last normal order date
+2020-11-16,2020-12-14,2542,0.238,Fast sellers only
+2020-11-23,2020-12-21,0,0.0,Too late
+2020-11-30,2020-12-28,0,0.0,Too late

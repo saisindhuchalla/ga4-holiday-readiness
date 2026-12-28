@@ -1,0 +1,9 @@
+grouping_name,segment,first_time_checkouts,first_time_pct,returning_pct
+All,All shoppers,3769,66.3,81.7
+Country,United States,1655,66.5,81.6
+Country,All other countries,1445,66.4,81.2
+Country,India,345,64.3,81.6
+Country,Canada,324,66.7,85.2
+Device,desktop,2163,66.1,81.1
+Device,mobile,1530,66.3,82.3
+Device,tablet,76,69.7,87.3

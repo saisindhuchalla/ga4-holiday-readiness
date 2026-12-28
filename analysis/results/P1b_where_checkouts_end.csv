@@ -1,0 +1,7 @@
+outcome,sessions,pct_of_checkouts
+1 Ordered,4446,40
+2 Not real: looks automated,2004,18
+"3 Not lost: bought, but the order record is broken",399,3.6
+4 Unknown: orders were not recorded properly (from 26 Jan),239,2.2
+5 Real loss: left before payment,2157,19.4
+"6 Real loss: reached payment, no purchase",1861,16.8

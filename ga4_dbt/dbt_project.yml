@@ -1,0 +1,48 @@
+# GA4 ecommerce analytics - dbt project
+name: 'ga4_dbt'
+version: '1.0.0'
+
+# This setting configures which "profile" dbt uses for this project.
+profile: 'ga4_dbt'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+# Date range of the GA4 sample export (daily tables events_YYYYMMDD)
+vars:
+  ga4_start_date: '20201101'
+  ga4_end_date: '20210131'
+  # A session looks automated when at least this many checkout sessions share its exact page path...
+  automated_min_sessions: 5
+  # ...and the path has at least this many pages.
+  automated_min_pages: 6
+  # First day with dependable add_to_cart events (missing or patchy before this)
+  cart_reliable_from: '2020-11-26'
+  # First day when most purchase events arrive without an order ID or revenue
+  orders_incomplete_from: '2021-01-26'
+  # An order line with at least this many units of one product counts as bulk
+  bulk_line_min_units: 20
+  # Browse-collection categories (merchandising lists, not product types).
+  # A product's canonical category is chosen from the other categories first.
+  ga4_collection_category_prefixes:
+    - 'Home/Sale'
+    - 'Home/New'
+    - 'Home/Shop by Brand'
+    - 'Home/Eco-Friendly'
+
+models:
+  ga4_dbt:
+    staging:
+      +materialized: table
+    intermediate:
+      +materialized: table
+    marts:
+      +materialized: table

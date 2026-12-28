@@ -1,0 +1,4 @@
+step_no,step,raw_sessions,raw_pct_of_checkouts,clean_sessions,clean_pct_of_checkouts
+1,Began checkout,11106,100,8611,100
+2,Reached payment,6813,61.3,6454,75
+3,Placed a valid order,4446,40,4398,51.1

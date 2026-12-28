@@ -1,0 +1,15 @@
+# Copy this to ~/.dbt/profiles.yml and put in your own Google Cloud project ID.
+# Never commit the real profiles.yml.
+ga4_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth
+      project: your-gcp-project-id
+      dataset: ga4_dataset
+      location: US
+      threads: 4
+      priority: interactive
+      job_execution_timeout_seconds: 300
+      job_retries: 1

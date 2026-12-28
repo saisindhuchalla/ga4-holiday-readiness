@@ -1,0 +1,7 @@
+weeks ahead,method,weeks tested,WAPE %,bias %
+1,Same as last week,11,36,-1
+1,Average of last 3 weeks,11,51,2
+1,Exponential smoothing,11,45,1
+4,Same as last week,8,101,26
+4,Average of last 3 weeks,8,94,25
+4,Exponential smoothing,8,91,22

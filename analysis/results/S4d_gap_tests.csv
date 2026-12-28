@@ -1,0 +1,4 @@
+comparison,n1,n2,rate1 %,rate2 %,gap (points),low,high,p (Holm)
+Returning vs first-time,3537,3769,78.8,66.3,12.5,10.5,14.5,< 0.001
+First-time: sign-in page only vs created an account,1454,1947,77.4,54.7,22.7,19.5,25.7,< 0.001
+"First-time: buy, sign-in page only vs created an account",1454,1947,54.5,34.6,19.9,16.5,23.1,< 0.001

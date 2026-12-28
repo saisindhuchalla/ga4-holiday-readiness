@@ -1,0 +1,4 @@
+alert,days_fired,first_day,last_day,fired_in_quiet_period
+Cart: fewer than 5 cart adds per 100 product views,23,2020-11-01,2020-11-25,
+Orders: over 30% of purchases have no order ID or revenue,7,2020-12-30,2021-01-31,2020-12-30
+Traffic: over 10% of checkouts look automated,44,2020-11-01,2020-12-14,

@@ -1,0 +1,49 @@
+version: 2
+
+models:
+  - name: stg_ga4__events
+    description: >
+      One row per GA4 event with nested fields flattened. Placeholders such as
+      '(not set)' are converted to null, and mixed-type params are cast to one type.
+    columns:
+      - name: event_date
+        data_tests:
+          - not_null
+      - name: event_ts
+        data_tests:
+          - not_null
+      - name: event_name
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: ['page_view', 'user_engagement', 'scroll', 'view_item', 'session_start',
+                       'first_visit', 'view_promotion', 'add_to_cart', 'begin_checkout',
+                       'select_item', 'view_search_results', 'add_shipping_info',
+                       'add_payment_info', 'select_promotion', 'purchase', 'click',
+                       'view_item_list']
+              config:
+                severity: warn
+      - name: user_pseudo_id
+        description: Pseudonymous browser ID. The main user key.
+        data_tests:
+          - not_null
+      - name: session_key
+        description: user_pseudo_id plus ga_session_id. A session is unique only by this pair.
+        data_tests:
+          - not_null
+      - name: transaction_id
+        description: >
+          Order ID. Taken from the ecommerce record, falling back to the event param.
+          Null on non-purchase events and on 450 malformed purchase events.
+
+  - name: stg_ga4__items
+    description: >
+      One row per product per event. Price and item revenue are populated only
+      on purchase items; item_id is null on promotion events by design.
+    columns:
+      - name: event_name
+        data_tests:
+          - not_null
+      - name: user_pseudo_id
+        data_tests:
+          - not_null

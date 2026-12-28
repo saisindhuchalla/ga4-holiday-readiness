@@ -1,0 +1,174 @@
+version: 2
+
+models:
+  # ---------------- dimensions
+  - name: dim_date
+    description: One row per day in the export window (GA4 property time zone).
+    columns:
+      - name: date_day
+        data_tests: [unique, not_null]
+      - name: has_reliable_cart_data
+        description: False before 26 Nov 2020, when add_to_cart events are missing or patchy.
+        data_tests: [not_null]
+      - name: has_complete_orders
+        description: False from 26 Jan 2021, when most purchase events have no order ID or revenue.
+        data_tests: [not_null]
+
+  - name: dim_channel
+    description: The eight marketing channels a session can belong to.
+    columns:
+      - name: channel
+        data_tests: [unique, not_null]
+
+  - name: dim_device
+    description: Distinct device category, operating system and browser combinations.
+    columns:
+      - name: device_key
+        data_tests: [unique, not_null]
+
+  - name: dim_geo
+    description: Distinct country, region and city combinations.
+    columns:
+      - name: geo_key
+        data_tests: [unique, not_null]
+
+  - name: dim_products
+    description: One row per product with a canonical name, category and department.
+    columns:
+      - name: item_id
+        data_tests: [unique, not_null]
+      - name: department
+        description: One department per product name, taken from the pages it was browsed on.
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: ['Apparel', 'Lifestyle', 'Campus Collection', 'Stationery', 'Gift Cards', 'Other']
+
+  - name: dim_users
+    description: One row per user with lifetime session, order and revenue totals in the window.
+    columns:
+      - name: user_pseudo_id
+        data_tests: [unique, not_null]
+
+  # ---------------- facts
+  - name: fct_sold_out_periods
+    description: One row per period in which a product looks sold out (inferred, there are no stock levels in GA4).
+    columns:
+      - name: item_name
+        data_tests: [not_null]
+      - name: first_day
+        data_tests: [not_null]
+  - name: fct_sessions
+    description: One row per session, with funnel flags, attribution and order totals.
+    columns:
+      - name: session_key
+        data_tests: [unique, not_null]
+      - name: is_automated
+        description: >
+          True when the session's exact page path repeats across checkout sessions (looks automated).
+          Exclude these sessions from checkout rates.
+        data_tests: [not_null]
+      - name: session_date
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_day
+      - name: user_pseudo_id
+        data_tests:
+          - relationships:
+              to: ref('dim_users')
+              field: user_pseudo_id
+      - name: channel
+        data_tests:
+          - relationships:
+              to: ref('dim_channel')
+              field: channel
+      - name: device_key
+        data_tests:
+          - relationships:
+              to: ref('dim_device')
+              field: device_key
+      - name: geo_key
+        data_tests:
+          - relationships:
+              to: ref('dim_geo')
+              field: geo_key
+
+  - name: fct_orders
+    description: One row per valid order.
+    columns:
+      - name: has_bulk_line
+        description: True when any line in the order is a bulk line.
+        data_tests: [not_null]
+      - name: order_key
+        data_tests: [unique, not_null]
+      - name: order_date
+        data_tests:
+          - relationships:
+              to: ref('dim_date')
+              field: date_day
+      - name: session_key
+        data_tests:
+          - relationships:
+              to: ref('fct_sessions')
+              field: session_key
+      - name: user_pseudo_id
+        data_tests:
+          - relationships:
+              to: ref('dim_users')
+              field: user_pseudo_id
+      - name: channel
+        data_tests:
+          - relationships:
+              to: ref('dim_channel')
+              field: channel
+      - name: revenue_usd
+        data_tests: [not_null]
+
+  - name: fct_order_items
+    description: One row per product per order.
+    columns:
+      - name: size_type
+        description: Kind of variant sold - adult size, kids size, color, or one option only.
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: ['adult', 'kids', 'color', 'one option']
+      - name: is_bulk_line
+        description: True when the line has 20 or more units of one product. Separate from normal demand.
+        data_tests: [not_null]
+      - name: order_item_key
+        data_tests: [unique, not_null]
+      - name: order_key
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('fct_orders')
+              field: order_key
+      - name: item_id
+        data_tests:
+          - relationships:
+              to: ref('dim_products')
+              field: item_id
+
+  - name: fct_product_daily
+    description: One row per product per day with browsing counts and sales. Automated sessions are left out of the browsing counts.
+    columns:
+      - name: add_to_carts
+        description: Times this product was the one added to a cart. Undercounts, because about 36% of cart events mark no product.
+        data_tests: [not_null]
+      - name: item_views
+        description: Times the product was listed in a view event, not true product views. Do not use for conversion rates.
+      - name: item_id
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_products')
+              field: item_id
+      - name: event_date
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_day

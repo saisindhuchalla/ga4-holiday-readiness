@@ -1,0 +1,5 @@
+department,normal_week_units,average_peak_week_units,average_uplift,busiest_week_start,busiest_week_uplift,units_sold_in_peak,normal_weeks_of_stock_needed,extra_units_above_normal,peak_revenue_usd
+Apparel,507,952,1.9,2020-12-07,2.3,3809,7.5,1782,109176
+Lifestyle,409,859,2.1,2020-12-07,2.8,3436,8.4,1799,50565
+Campus Collection,144,327,2.3,2020-12-07,2.9,1307,9.1,731,14963
+Stationery,349,532,1.5,2020-12-07,1.8,2126,6.1,730,8478

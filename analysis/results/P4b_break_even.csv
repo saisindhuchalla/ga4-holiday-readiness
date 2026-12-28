@@ -1,0 +1,7 @@
+threshold_usd,orders_already_qualifying,pct_of_orders,cost_on_existing_orders_usd,lost_baskets_that_qualify,avg_lost_basket_usd,profit_per_order_won_usd,orders_needed,win_back_needed_pct
+0,3729,100,26103,2386,37.73,8.09,3226,135.2
+25,2886,77.4,20202,1077,68.43,20.37,992,92.1
+50,1781,47.8,12467,493,105.07,35.03,356,72.2
+75,1123,30.1,7861,285,137.29,47.91,164,57.5
+100,627,16.8,4389,153,180.24,65.1,67,44
+150,311,8.3,2177,66,259.28,96.71,23,34.2

@@ -1,0 +1,7 @@
+shopper,account_step,checkouts,pct_of_shopper_type,reach_payment_pct,purchase_pct
+First-time,1 Neither,368,9.8,83.7,63.9
+First-time,2 Saw the sign-in page only,1454,38.6,77.4,54.5
+First-time,3 Created an account,1947,51.7,54.7,34.6
+Returning,1 Neither,606,12.5,88,69.8
+Returning,2 Saw the sign-in page only,3111,64.3,87.5,64.1
+Returning,3 Created an account,1125,23.2,62.2,42.2

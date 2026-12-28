@@ -1,0 +1,8 @@
+scenario,best size
+Base case,1.2
+Season 30% weaker,0.85
+Season 30% stronger,1.55
+Add sales missed while sold out (upper),1.25
+Leftovers sold at 25% off,2.5
+Leftovers sold at 70% off,0.85
+Leftovers never sell,0.55

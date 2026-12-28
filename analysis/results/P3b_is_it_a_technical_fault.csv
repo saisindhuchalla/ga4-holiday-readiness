@@ -1,0 +1,18 @@
+grouping_name,segment,payment_sessions,no_purchase_pct
+All,All,6454,28.8
+Browser,Chrome on desktop,3168,28.3
+Browser,Safari on mobile,1282,29.1
+Browser,Chrome on mobile,1100,26.9
+Browser,Safari on desktop,280,31.1
+Browser,<Other> on mobile,119,26.1
+Browser,Edge on desktop,114,36.8
+Browser,Android Webview on mobile,106,36.8
+Browser,Firefox on desktop,102,33.3
+Country,United States,2811,28.4
+Country,India,598,28.1
+Country,Canada,521,29
+Country,United Kingdom,191,23.6
+Country,France,135,25.2
+Country,Spain,124,26.6
+Country,Germany,117,31.6
+Country,Taiwan,115,35.7

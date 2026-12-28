@@ -1,0 +1,49 @@
+week_start_date,department,units,period
+2020-11-02,Apparel,403,Normal weeks
+2020-11-02,Campus Collection,105,Normal weeks
+2020-11-02,Lifestyle,464,Normal weeks
+2020-11-02,Stationery,261,Normal weeks
+2020-11-09,Apparel,505,Normal weeks
+2020-11-09,Campus Collection,114,Normal weeks
+2020-11-09,Lifestyle,371,Normal weeks
+2020-11-09,Stationery,386,Normal weeks
+2020-11-16,Apparel,612,Normal weeks
+2020-11-16,Campus Collection,213,Normal weeks
+2020-11-16,Lifestyle,393,Normal weeks
+2020-11-16,Stationery,400,Normal weeks
+2020-11-23,Apparel,894,Peak weeks
+2020-11-23,Campus Collection,278,Peak weeks
+2020-11-23,Lifestyle,698,Peak weeks
+2020-11-23,Stationery,529,Peak weeks
+2020-11-30,Apparel,943,Peak weeks
+2020-11-30,Campus Collection,260,Peak weeks
+2020-11-30,Lifestyle,758,Peak weeks
+2020-11-30,Stationery,423,Peak weeks
+2020-12-07,Apparel,1160,Peak weeks
+2020-12-07,Campus Collection,419,Peak weeks
+2020-12-07,Lifestyle,1129,Peak weeks
+2020-12-07,Stationery,645,Peak weeks
+2020-12-14,Apparel,812,Peak weeks
+2020-12-14,Campus Collection,350,Peak weeks
+2020-12-14,Lifestyle,851,Peak weeks
+2020-12-14,Stationery,529,Peak weeks
+2020-12-21,Apparel,236,After the peak
+2020-12-21,Campus Collection,155,After the peak
+2020-12-21,Lifestyle,254,After the peak
+2020-12-21,Stationery,248,After the peak
+2020-12-28,Apparel,149,After the peak
+2020-12-28,Campus Collection,35,After the peak
+2020-12-28,Lifestyle,212,After the peak
+2020-12-28,Stationery,213,After the peak
+2021-01-04,Apparel,161,After the peak
+2021-01-04,Campus Collection,79,After the peak
+2021-01-04,Lifestyle,172,After the peak
+2021-01-04,Stationery,103,After the peak
+2021-01-11,Apparel,241,After the peak
+2021-01-11,Campus Collection,91,After the peak
+2021-01-11,Lifestyle,196,After the peak
+2021-01-11,Stationery,187,After the peak
+2021-01-18,Apparel,492,After the peak
+2021-01-18,Campus Collection,161,After the peak
+2021-01-18,Lifestyle,522,After the peak
+2021-01-18,Stationery,305,After the peak

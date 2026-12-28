@@ -1,0 +1,6 @@
+n,total,raw_dataset,clean_tables
+1,Events,4295584,4295584
+2,Users,270154,270154
+3,Sessions,360129,360129
+4,Orders (raw: purchase events),5692,4918
+5,"Revenue, USD",362165,340145

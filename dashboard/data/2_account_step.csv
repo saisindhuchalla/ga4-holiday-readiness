@@ -1,0 +1,7 @@
+sort_order,shopper,account_step,checkouts,reach_payment,buy
+1,First-time,Saw no account page,368,0.837,0.639
+2,First-time,Only saw sign-in page,1454,0.774,0.545
+3,First-time,Created an account,1947,0.547,0.346
+1,Returning,Saw no account page,606,0.88,0.698
+2,Returning,Only saw sign-in page,3111,0.875,0.641
+3,Returning,Created an account,1125,0.622,0.422

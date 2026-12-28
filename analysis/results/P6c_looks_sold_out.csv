@@ -1,0 +1,57 @@
+product,products,periods_starting_in_peak,first_day,last_day_out,days_out,cart_adds,checkouts,units_missed_in_peak_upper,revenue_missed_in_peak_upper_usd,revenue_missed_total_upper_usd,units_per_cart_add_used
+ALL PRODUCTS,55,48,2020-11-26,2021-01-25,1889,4038,22,1115,13584,22629,0.47
+Google Leather Strap Hat Black,1,1,2020-11-26,2021-01-25,61,337,0,108,1561,2298,0.47
+Google Small Standard Journal Navy,1,1,2020-11-27,2021-01-13,48,289,2,102,597,798,0.47
+Google Infant Charcoal Onesie,1,1,2020-12-01,2021-01-17,48,236,0,100,2081,2306,0.47
+YouTube Small Sticker Sheet,1,1,2020-11-26,2021-01-25,61,217,0,55,138,255,0.47
+Google Leather Strap Hat Blue,1,1,2020-12-10,2021-01-25,47,217,0,59,858,1478,0.47
+Google Phone Stand Bamboo,1,2,2020-11-26,2021-01-07,42,167,0,59,248,328,0.47
+Google Decal,1,1,2020-12-12,2021-01-25,45,160,0,32,22,51,0.47
+Google Land & Sea Mug,1,1,2020-11-26,2021-01-21,45,135,0,44,636,913,0.47
+Google Mural Bottle,1,1,2020-11-26,2021-01-09,45,123,2,47,917,1129,0.47
+YouTube Leather Strap Hat Black,1,1,2020-12-11,2021-01-11,31,111,1,24,255,545,0.47
+Google Clear Pen 4-Pack,1,1,2020-12-17,2021-01-25,40,109,0,14,42,159,0.47
+Google Mountain View Campus Sticker,1,1,2020-11-26,2021-01-13,49,96,1,39,45,52,0.47
+Android Large Trace Journal Black,1,1,2020-12-05,2021-01-15,42,88,1,23,153,281,0.47
+Google Jotter Task Pad,1,1,2020-11-26,2021-01-05,41,81,0,32,89,106,0.47
+YouTube Crew Socks,1,1,2020-12-15,2021-01-25,42,80,0,14,184,507,0.47
+YouTube Play Mug,1,1,2020-12-19,2021-01-25,38,75,0,3,36,383,0.47
+Google Camp Mug Ivory,1,1,2020-12-17,2021-01-13,28,75,0,10,106,377,0.47
+Google Speckled Beanie Navy,1,1,2020-12-18,2021-01-14,28,65,0,7,120,522,0.47
+Android Iconic Mug Gray,1,1,2020-12-16,2021-01-25,41,64,0,9,131,441,0.47
+Google Cork Base Tumbler,1,1,2020-12-10,2021-01-12,34,62,0,19,434,656,0.47
+Google Woodtop Bottle Black,1,1,2020-12-16,2021-01-11,27,58,1,13,322,668,0.47
+Google Speckled Beanie Grey,1,1,2020-12-15,2021-01-18,35,56,2,6,100,432,0.47
+Google Crewneck Sweatshirt Green,1,1,2020-12-17,2021-01-05,20,56,1,16,729,1200,0.47
+Google Women's Tech Fleece Vest Charcoal,1,1,2020-11-26,2021-01-13,49,55,0,24,1118,1182,0.47
+YouTube Jotter Task Pad,1,0,2020-12-31,2021-01-25,26,55,0,0,0,69,0.47
+Google PNW Campus Sticker,1,1,2020-11-26,2021-01-09,45,53,0,21,22,26,0.47
+Google Sunnyvale Campus Sticker,1,1,2020-11-26,2020-12-15,20,52,0,24,27,27,0.47
+YouTube Transmission Journal Red,1,1,2020-12-14,2021-01-25,43,50,0,4,59,325,0.47
+Google Youth FC Tee Charcoal,1,1,2020-12-14,2021-01-05,23,48,0,12,255,471,0.47
+Google Mouse Pad Navy,1,1,2020-12-18,2021-01-22,36,46,1,1,6,89,0.47
+Google Color Block Notebook,1,1,2020-11-26,2021-01-06,42,44,1,18,187,216,0.47
+Google Striped Penny Pouch,1,1,2020-11-26,2021-01-06,42,42,0,16,38,46,0.47
+Google Mural Mug,1,1,2020-11-26,2020-12-07,12,38,0,18,257,257,0.47
+Google Navy Speckled Tee,1,0,2020-12-27,2021-01-08,13,38,0,0,0,446,0.47
+Google Confetti Slim Task Pad,1,1,2020-12-11,2021-01-22,43,38,0,7,23,62,0.47
+Google Youth Badge Tee Navy,1,1,2020-12-10,2021-01-15,37,37,0,12,163,242,0.47
+Stainless Bent Straw/Cleaner,1,1,2020-11-26,2020-12-10,15,35,1,16,34,34,0.47
+Android Jotter Task Pad,1,1,2020-11-26,2021-01-06,42,35,1,14,32,39,0.47
+Google Tech Taco,1,1,2020-12-05,2021-01-19,46,31,1,9,29,47,0.47
+Google Sunnyvale Campus Mug,1,1,2020-12-13,2021-01-25,44,29,1,8,56,96,0.47
+Google Split Seam Tee Olive,1,1,2020-11-26,2020-12-12,17,28,1,13,283,283,0.47
+Google Mini Kick Ball,1,1,2020-12-05,2020-12-14,10,28,0,13,23,23,0.47
+Google Thermal Tumbler Navy,1,1,2020-12-13,2021-01-11,30,27,1,7,102,197,0.47
+Google Bear Baby Blanket Beige,1,1,2020-11-26,2020-12-14,19,27,0,13,242,242,0.47
+Google NYC Campus Sticker,1,0,2020-12-23,2021-01-19,28,27,0,0,0,13,0.47
+Google NYC Campus Mug,1,0,2021-01-06,2021-01-25,20,25,0,0,0,82,0.47
+Google Women's Microfleece Jacket Black,1,1,2020-11-30,2020-12-06,7,24,0,11,707,707,0.47
+Google Infant Hero Tee Olive,1,0,2021-01-05,2021-01-25,21,24,0,0,0,162,0.47
+Google Tee Yellow,1,0,2021-01-14,2021-01-21,8,23,1,0,0,101,0.47
+Google Toddler Hero Tee Black,1,1,2020-12-19,2021-01-25,38,21,1,0,6,132,0.47
+Google Perk Thermal Tumbler,1,0,2020-12-24,2021-01-21,29,21,0,0,0,166,0.47
+Google Men's Tech Fleece Grey,1,0,2020-12-25,2021-01-02,9,20,1,0,0,700,0.47
+Google Super G Tumbler (Blue Lid),1,1,2020-12-05,2021-01-25,52,20,0,4,87,216,0.47
+Google Frisbee,1,1,2020-12-01,2021-01-06,37,20,0,9,11,12,0.47
+Google Cloth & Pouch Black,1,1,2020-12-09,2021-01-25,48,20,0,3,11,31,0.47

@@ -1,0 +1,7 @@
+n,answer,raw_dataset,clean_tables
+1,"P4 Orders of $100 or more, %",16.4,16.8
+2,"P5 Average peak week against a normal week, times",1.64,1.89
+3,P5 Units sold in the four peak weeks,11988,10678
+4,P6 Units in the week after the peak (21 December),1024,893
+5,P7 Products bringing 80% of peak revenue,108,105
+6,P6 Cart adds counted,667426,37257

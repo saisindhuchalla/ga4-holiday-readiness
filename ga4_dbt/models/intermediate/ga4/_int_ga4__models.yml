@@ -1,0 +1,72 @@
+version: 2
+
+models:
+  - name: int_ga4__orders
+    description: >
+      One row per valid order. Order key is transaction_id plus session_key: duplicate fires
+      inside one session collapse to the first event, reused order IDs in other sessions are kept.
+    columns:
+      - name: order_key
+        data_tests: [unique, not_null]
+      - name: revenue_usd
+        data_tests: [not_null]
+      - name: n_events_collapsed
+        description: Number of raw purchase events behind this order (1 = no duplicates).
+
+  - name: int_ga4__rejected_purchases
+    description: Purchase events with no order ID or no revenue. Excluded from orders, kept for audit.
+
+  - name: int_ga4__sessions
+    description: >
+      One row per session with funnel-step flags, first-touch and session attribution,
+      channel groups and order totals.
+    columns:
+      - name: session_key
+        data_tests: [unique, not_null]
+      - name: first_touch_channel
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: ['Organic Search', 'Direct', 'Paid Search', 'Referral', 'Internal', 'Affiliate', 'Email', 'Unknown']
+      - name: session_channel
+        description: >
+          Channel of the session. Uses session source/medium when present; otherwise first-touch
+          for a user's first session, and Direct for return visits (see session_channel_method).
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: ['Organic Search', 'Direct', 'Paid Search', 'Referral', 'Internal', 'Affiliate', 'Email', 'Unknown']
+      - name: session_channel_method
+        description: Which rule produced session_channel.
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: ['session_params', 'first_touch_fallback', 'inferred_direct']
+
+  - name: int_ga4__product_departments
+    description: One row per product name with one department, for demand and stock questions.
+    columns:
+      - name: item_name
+        data_tests: [unique, not_null]
+
+  - name: int_ga4__session_paths
+    description: >
+      One row per session with its page path and the is_automated flag. The rule's two limits are
+      variables in dbt_project.yml.
+    columns:
+      - name: session_key
+        data_tests: [unique, not_null]
+      - name: is_automated
+        data_tests: [not_null]
+
+  - name: int_ga4__products
+    description: >
+      One row per product with a canonical name and category. Browse collections (Sale, New,
+      Shop by Brand, Eco-Friendly) are used only if a product has no other category.
+    columns:
+      - name: item_id
+        data_tests: [unique, not_null]
+      - name: category_quality
+        data_tests:
+          - accepted_values:
+              values: ['product_category', 'collection_only', 'none']

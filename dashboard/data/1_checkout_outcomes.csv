@@ -1,0 +1,7 @@
+sort_order,outcome,sessions,share_of_checkouts
+1,Ordered,4446,0.4003
+2,Not real: looks automated,2004,0.1804
+3,"Bought, record broken",399,0.0359
+4,Unknown: from 26 January,239,0.0215
+5,Lost before payment,2157,0.1942
+6,Lost at payment,1861,0.1676

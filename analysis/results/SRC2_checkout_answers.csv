@@ -1,0 +1,8 @@
+n,answer,raw_dataset,clean_tables
+1,"P1 Checkouts that reach payment, %",61.3,75
+2,P1 Checkouts lost before payment,4293,2157
+3,"P2 First-time shoppers reaching payment, %",43.9,66.3
+4,"P2 Returning shoppers reaching payment, %",81.6,81.7
+5,"P2 First-time, sign-in page only, reaching payment, %",33.7,77.4
+6,"P2 First-time, created an account, reaching payment, %",54.2,54.7
+7,"P3 Payment sessions with no purchase, %",28.9,28.8

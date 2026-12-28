@@ -1,0 +1,3 @@
+leak,lost_sessions,buys_later_anyway_pct,extra_orders_low,extra_orders_high,revenue_low_usd,revenue_high_usd
+Before payment,2157,7,71,214,4934,14803
+At payment,1776,24.3,67,202,4651,13954
