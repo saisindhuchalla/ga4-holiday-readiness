@@ -102,7 +102,7 @@ Two notebooks, each picking up a problem that SQL alone cannot finish.
 - **Do:** build a Looker Studio dashboard with three pages: checkout loss, holiday demand, and stock plan. Write a one-page memo: problem, solution, value, risks, trial plan.
 - **Done when:** a manager can find each problem and its solution without help.
 
-### Stage 6. Publish on GitHub and document
+### Stage 6. Publish on GitHub and document (done 2026-12-27)
 - **Do:** write the README, whose first screen holds the question, the recommendation, one chart and the main limit. Finish the decision log and data dictionary, add "How I used AI, and how I checked it", remove old drafts, and check for the project ID and credentials.
 - **Done when:** someone else can follow the README and rebuild the project.
 
@@ -124,7 +124,7 @@ At 5% to 15%, winning back shoppers lost before payment gives about 82 to 247 or
 
 - [x] One-page memo: problem, solution, value, risks, trial plan
 - [x] Looker Studio dashboard (Power BI Desktop needs Windows): checkout loss, holiday demand, stock plan
-- [ ] GitHub repository: code, dbt models and tests, README, decision log. The first screen of the README holds the question, recommendation, one chart and the main limit
+- [x] GitHub repository: code, dbt models and tests, README, decision log. The first screen of the README holds the question, recommendation, one chart and the main limit
 - [x] Forecast comparison table with WAPE and bias
 - [x] Sensitivity note: which assumption flips each answer
 - [x] "How I used AI, and how I checked it" section
