@@ -37,6 +37,8 @@ An eighth problem, the size mix for clothing, was left out.
 
 Built in Google Data Studio (formerly Looker Studio) from the CSV files in [dashboard/data](dashboard/data). The live report is private.
 
+![Dashboard page on checkout loss, with a waterfall from all checkouts to real losses](docs/images/dashboard_checkout_loss.png)
+
 ![Dashboard page on holiday demand, with weekly units by department](docs/images/dashboard_holiday_demand.png)
 
 ![Dashboard page on the stock plan, with the units to buy for each protected product](docs/images/dashboard_stock_plan.png)
