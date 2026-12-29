@@ -80,17 +80,4 @@ Google's public GA4 data (BigQuery)
 ```
 
 - **Data:** `bigquery-public-data.ga4_obfuscated_sample_ecommerce` (Google Merchandise Store): 4.3 million events, 360,129 sessions, 4,918 valid orders.
-- **Suspicious rows are flagged, not deleted,** so totals still reconcile to the source.
 - **Tools:** SQL, BigQuery, dbt, Python (pandas, statsmodels), Data Studio, Git.
-
-
-## Where things are
-
-| Folder | What it holds |
-|---|---|
-| [docs](docs) | Memo, findings, [decision log](docs/decision_log.md), [data quality log](docs/data_quality_log.md), data dictionaries, [plan and status](docs/PROJECT_STATUS.md) |
-| [ga4_dbt](ga4_dbt) | dbt models and tests |
-| [sql](sql) | First cleaning, used as an independent check |
-| [analysis](analysis) | One query file per problem, and every saved result |
-| [notebooks](notebooks) | [Holiday buy forecast](notebooks/01_holiday_buy_forecast.ipynb) and [guest checkout test plan](notebooks/02_guest_checkout_test.ipynb) |
-| [dashboard](dashboard) | Dashboard data and [build guide](dashboard/BUILD_GUIDE.md) |
